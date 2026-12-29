@@ -1,11 +1,69 @@
 <!DOCTYPE html>
-<html lang = "en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content = "width=device-width, initial-scale=1">
-        <title>Kayleen's Website</title>
-        <link rel="stylesheet" href="css/styles.css" type="text/css">
-    </head>
-    <body>
-    </body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kayleen Tran</title>
+<meta name="description" content="Kayleen Tran is a software engineering student at UC Irvine who also designs.">
+<link rel="preload" href="fonts/HostGrotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="wrap">
+
+<nav class="tabs" aria-label="Main">
+<a class="tab tab--olive" href="index.html" aria-current="page">About</a>
+<a class="tab tab--burgundy" href="work.html">Work</a>
+<!-- TODO: add resume.pdf to the site root -->
+<a class="tab tab--fuchsia" href="resume.pdf">Resume</a>
+<a class="tab tab--indigo" href="mailto:kayleen.tv.tran@gmail.com">Contact me</a>
+</nav>
+
+<main>
+<section class="sheet about">
+<div class="about__photo">
+<!-- TODO: replace with <img class="slot" src="images/kayleen.jpg" alt="Kayleen Tran"> -->
+<div class="slot">Photo of you</div>
+</div>
+<div class="about__body">
+<h1>I’m Kayleen, a software engineering student from San Diego. I build software to reach users where they are.</h1>
+<div>
+<div class="fact">
+<h2>Workshops Director</h2>
+<p>Design at UCI, the UI/UX club<br>Workshops on Figma, branding and design sprints</p>
+</div>
+<div class="fact">
+<h2>Python course reader</h2>
+<p>UC Irvine<br>Helping teach Python and grading student work</p>
+</div>
+<div class="fact">
+<h2>B.S. Software Engineering</h2>
+<p>UC Irvine<br>Graduating June 2027</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="rings" aria-hidden="true">
+<div><svg width="24" height="74" viewBox="0 0 24 74"><circle cx="13" cy="8" r="6" fill="#CC8FA6"/><circle cx="13" cy="66" r="6" fill="#CC8FA6"/><path d="M14 8C3 10 3 64 14 66" fill="none" stroke="#5B4650" stroke-width="7" stroke-linecap="round"/><path d="M13 8C2.5 11 2.5 63 13 66" fill="none" stroke="#EFE3E8" stroke-width="3" stroke-linecap="round"/></svg><svg width="24" height="74" viewBox="0 0 24 74"><circle cx="13" cy="8" r="6" fill="#CC8FA6"/><circle cx="13" cy="66" r="6" fill="#CC8FA6"/><path d="M14 8C3 10 3 64 14 66" fill="none" stroke="#5B4650" stroke-width="7" stroke-linecap="round"/><path d="M13 8C2.5 11 2.5 63 13 66" fill="none" stroke="#EFE3E8" stroke-width="3" stroke-linecap="round"/></svg><svg width="24" height="74" viewBox="0 0 24 74"><circle cx="13" cy="8" r="6" fill="#CC8FA6"/><circle cx="13" cy="66" r="6" fill="#CC8FA6"/><path d="M14 8C3 10 3 64 14 66" fill="none" stroke="#5B4650" stroke-width="7" stroke-linecap="round"/><path d="M13 8C2.5 11 2.5 63 13 66" fill="none" stroke="#EFE3E8" stroke-width="3" stroke-linecap="round"/></svg></div>
+<div><svg width="24" height="74" viewBox="0 0 24 74"><circle cx="13" cy="8" r="6" fill="#CC8FA6"/><circle cx="13" cy="66" r="6" fill="#CC8FA6"/><path d="M14 8C3 10 3 64 14 66" fill="none" stroke="#5B4650" stroke-width="7" stroke-linecap="round"/><path d="M13 8C2.5 11 2.5 63 13 66" fill="none" stroke="#EFE3E8" stroke-width="3" stroke-linecap="round"/></svg><svg width="24" height="74" viewBox="0 0 24 74"><circle cx="13" cy="8" r="6" fill="#CC8FA6"/><circle cx="13" cy="66" r="6" fill="#CC8FA6"/><path d="M14 8C3 10 3 64 14 66" fill="none" stroke="#5B4650" stroke-width="7" stroke-linecap="round"/><path d="M13 8C2.5 11 2.5 63 13 66" fill="none" stroke="#EFE3E8" stroke-width="3" stroke-linecap="round"/></svg><svg width="24" height="74" viewBox="0 0 24 74"><circle cx="13" cy="8" r="6" fill="#CC8FA6"/><circle cx="13" cy="66" r="6" fill="#CC8FA6"/><path d="M14 8C3 10 3 64 14 66" fill="none" stroke="#5B4650" stroke-width="7" stroke-linecap="round"/><path d="M13 8C2.5 11 2.5 63 13 66" fill="none" stroke="#EFE3E8" stroke-width="3" stroke-linecap="round"/></svg></div>
+</div>
+
+<section class="sheet draw" id="draw">
+<div class="draw__side">
+<div>
+<h2>Draw something</h2>
+<p class="mono">Drag across the squares to draw, or start over on a different sheet.</p>
+</div>
+<div class="draw__tools">
+<button type="button" class="clear">Clear</button>
+</div>
+</div>
+<div class="grid" role="img" aria-label="Drawing grid"></div>
+</section>
+</main>
+
+</div>
+<script src="js/draw.js"></script>
+</body>
 </html>
